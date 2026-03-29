@@ -1,0 +1,33 @@
+{
+  "name": "safechat-backend",
+  "version": "1.0.0",
+  "description": "SafeChat 智能消息审核聊天室后端服务",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "chatroom",
+    "websocket",
+    "typescript",
+    "express",
+    "socket.io"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/express": "^4.17.21",
+    "@types/socket.io": "^3.0.2",
+    "@types/uuid": "^10.0.0",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "typescript": "^5.6.2",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2"
+  }
+}
